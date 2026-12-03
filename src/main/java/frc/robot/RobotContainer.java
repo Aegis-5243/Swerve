@@ -67,6 +67,7 @@ public class RobotContainer {
 
         new Trigger(Constants.controller::getYButton).whileTrue(
                 m_LinearActuatorSubSystem.LinearActuatorMethodCommand(LinearActuatorDirection.DOWN));
+        new Trigger(Constants.controller::getAButton).whileTrue(m_LinearActuatorSubSystem.goToPosition(Constants.LinearActuatorConstants.RESET));
     }
 
     /**
@@ -76,7 +77,7 @@ public class RobotContainer {
      */
     public Command getAutonomousCommand() {
         // An example command will be run in autonomous
-        var driveForwardCommand = new TimedDriveForward(m_driveSubsystem, 0);
+        var driveForwardCommand = new TimedDriveForward(m_driveSubsystem, 3);
         return driveForwardCommand;
         // return Autos.exampleAuto(m_driveSubsystem);
 

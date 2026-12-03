@@ -33,6 +33,7 @@ public final class Constants {
     public static class LinearActuatorConstants {
         public static final double MAX = 4.3;
         public static final double MIN = 0.6;
+        public static final double RESET = 2.46;
 }
 
 

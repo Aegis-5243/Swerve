@@ -12,6 +12,7 @@ public class TimedDriveForward extends Command {
     public TimedDriveForward(DriveSubsystem subsystem, double time){
         this.time = time;
         this.subsystem = subsystem;
+        this.timer = new Timer();
         addRequirements(subsystem);
 
     }
