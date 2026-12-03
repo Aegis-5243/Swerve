@@ -5,6 +5,7 @@
 package frc.robot;
 
 import frc.robot.commands.Autos;
+import frc.robot.commands.TimedDriveForward;
 import frc.robot.subsystems.DriveSubsystem;
 import frc.robot.subsystems.LinearActuatorSubSystem;
 import frc.robot.subsystems.QuestSubsystem;
@@ -75,6 +76,9 @@ public class RobotContainer {
      */
     public Command getAutonomousCommand() {
         // An example command will be run in autonomous
-        return Autos.exampleAuto(m_driveSubsystem);
+        var driveForwardCommand = new TimedDriveForward(m_driveSubsystem, 0);
+        return driveForwardCommand;
+        // return Autos.exampleAuto(m_driveSubsystem);
+
     }
 }
